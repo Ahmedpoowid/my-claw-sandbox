@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The perfect home for a hermit crab</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #stage canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #stage canvas + canvas { pointer-events: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./src/vendor/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<script src="data/vo.js"></script>
+<script type="module" src="src/film.js"></script>
+</body>
+</html>

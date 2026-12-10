@@ -1,0 +1,15 @@
+{
+  "name": "hermit-crab-short",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Coded 3D vertical Short: the perfect home for a hermit crab. Drawn in code, no video generation.",
+  "scripts": {
+    "vo": "python3 vo/make_vo.py",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.160.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "topic": "the perfect home for a hermit crab",
+  "beats": [
+    { "beat": "hook", "sentences": [
+      "This hermit crab has a tank, a lid, and a plastic shell.",
+      "It looks like a perfect home, right?",
+      "Watch what it does in the next few seconds."
+    ]},
+    { "beat": "loop1", "sentences": [
+      "Without sand, your crab digs at the glass all night.",
+      "Hermit crabs bury themselves to rest and to shed their skin.",
+      "So you add a deep bed of damp sand.",
+      "Damp sand holds moisture, so the air around the crab stays humid.",
+      "That is the sand bed."
+    ]},
+    { "beat": "loop2", "sentences": [
+      "In dry air, your crab stops eating and stays inside its shell.",
+      "Its gills need moisture to work properly.",
+      "So you add a humidity hut with a wet sponge inside.",
+      "The sponge slowly releases water into the air.",
+      "That is the humidity hut."
+    ]},
+    { "beat": "loop3", "sentences": [
+      "Your crab keeps trying on shells and walking away from them.",
+      "Hermit crabs need a bigger shell every time they grow.",
+      "So you add a shell box with spare shells.",
+      "The crab tries each one until it finds a good fit.",
+      "That is the shell box."
+    ]},
+    { "beat": "loop4", "sentences": [
+      "Your crab climbs into the water dish and gets stuck.",
+      "A deep dish of water can drown a hermit crab.",
+      "So you add a shallow dish with a flat stone in it.",
+      "The stone lets the crab climb in and out safely.",
+      "That is the water dish."
+    ]},
+    { "beat": "false_ending", "sentences": [
+      "Now it has everything: sand, humidity, shells, and water.",
+      "Your crab looks happy. Except it is cold at night.",
+      "Cold crabs move slowly and stop exploring.",
+      "Hermit crabs do best with warm air, around 24 to 29 degrees Celsius.",
+      "So you add a heat mat under one side of the tank only.",
+      "The crab can walk to the cool side when it gets too warm.",
+      "That is the heat mat."
+    ]},
+    { "beat": "twist", "sentences": [
+      "Then your crab hides in its shell and does not move for days.",
+      "You think something is wrong.",
+      "But this is molting, and it is completely normal.",
+      "Hermit crabs can stay hidden for days, or even weeks."
+    ]},
+    { "beat": "rule", "sentences": [
+      "If your hermit crab hides and goes still, do not dig it up.",
+      "Leave it alone, and keep the sand damp."
+    ]}
+  ]
+}
